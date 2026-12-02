@@ -2,7 +2,7 @@ pipeline {
 agent any
 
 environment {
-DOCKER_IMAGE = 'unnathic/demobook'
+DOCKER_IMAGE = 'unnathic/exp5testt'
 DOCKER_CREDENTIALS = 'dockerhub'
 }
 
