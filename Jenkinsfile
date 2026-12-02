@@ -2,8 +2,8 @@ pipeline {
 agent any
 
 environment {
-DOCKER_IMAGE = 'nehapmca/exp5repo'
-DOCKER_CREDENTIALS = 'dockerhub_credentials'
+DOCKER_IMAGE = 'unnathic/demobook'
+DOCKER_CREDENTIALS = 'dockerhub'
 }
 
 stages {
@@ -11,7 +11,7 @@ stages {
 stage('Checkout') {
 steps {
 git branch: 'main',
-url: 'https://github.com/nehhaaa58/exp5.3.git'
+url: 'https://github.com/unnathic4/experment56.git'
 }
 }
 
@@ -32,7 +32,7 @@ stage('Push Docker Image') {
 steps {
 withCredentials([
 usernamePassword(
-  credentialsId: 'dockerhub_credentials',
+  credentialsId: 'dockerhub',
 usernameVariable: 'DOCKER_USER',
 passwordVariable: 'DOCKER_PASS'
 )
